@@ -9,8 +9,8 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: 'Poppins', sans-serif;
-    background: linear-gradient(160deg, #062a2e 0%, #0b3d42 55%, #123f2e 100%);
-    color: #f3ead2;
+    background: linear-gradient(160deg, #3d0a14 0%, #6e1423 50%, #a4133c 100%);
+    color: #fff0f3;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -30,8 +30,8 @@
     text-align: center;
     max-width: 520px;
     width: 100%;
-    background: rgba(6, 42, 46, 0.55);
-    border: 1px solid rgba(212, 175, 55, 0.45);
+    background: rgba(61, 10, 20, 0.55);
+    border: 1px solid rgba(255, 143, 171, 0.5);
     border-radius: 20px;
     padding: 40px 26px;
   }
@@ -39,7 +39,7 @@
     letter-spacing: 3px;
     font-size: 12px;
     text-transform: uppercase;
-    color: #d4af37;
+    color: #ff8fab;
     margin-bottom: 8px;
   }
   h1 {
@@ -52,7 +52,7 @@
   .nama {
     font-size: clamp(19px, 5.5vw, 26px);
     font-weight: 600;
-    color: #ffd97a;
+    color: #ffc2d1;
     margin-bottom: 18px;
     word-break: break-word;
   }
@@ -60,15 +60,15 @@
     font-size: 15px;
     font-weight: 300;
     line-height: 1.75;
-    color: #e8dfc8;
+    color: #ffe5ec;
     margin-bottom: 14px;
   }
   .tanda {
     margin-top: 24px;
     font-size: 14px;
-    color: #b9c9b8;
+    color: #ffb3c1;
   }
-  .tanda strong { color: #f3ead2; }
+  .tanda strong { color: #fff0f3; }
 </style>
 </head>
 <body>
@@ -76,12 +76,10 @@
 
 <main class="kartu">
   <div class="kecil">Penghujung Tahun</div>
-  <h1>Selamat Tahun Baru 2027</h1>
+  <h1>Selamat Tahun Baru</h1>
   <div class="nama" id="penerima"></div>
-  <p>Terima kasih untuk semua orang baik yang pernah hadir, dan maaf untuk segala khilaf.
-Menyambut tahun baru dengan harapan baru. 
-Semoga kita dipertemukan lagi dengan hal-hal baik, dan orang-orang baik.</p>
-  <p>Terima kasih sudah mempercayakan helmnya ke kami.</p>
+  <p>Tahun ini helm boleh berdebu, kena hujan, dan kepanasan di jalan. Yang penting kepalanya tetap selamat sampai rumah.</p>
+  <p>Terima kasih sudah mempercayakan helmnya ke kami. Semoga tahun depan rezekinya selancar jalanan habis hujan, dan perjalanannya selalu pulang dengan selamat.</p>
   <div class="tanda">Salam hangat,<br><strong>Cuci Helm Tiara</strong></div>
 </main>
 
@@ -97,7 +95,7 @@ Semoga kita dipertemukan lagi dengan hal-hal baik, dan orang-orang baik.</p>
   var canvas = document.getElementById('langit');
   var ctx = canvas.getContext('2d');
   var partikel = [];
-  var warna = ['#ffd97a', '#d4af37', '#7fd1c0', '#f3ead2', '#e8a87c'];
+  var warna = ['#ffc2d1', '#ff8fab', '#fb6f92', '#fff0f3', '#ffd97a'];
 
   function ukuran() {
     canvas.width = window.innerWidth;
