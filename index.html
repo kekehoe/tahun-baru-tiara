@@ -15,8 +15,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
-    padding: 20px;
+    padding: 16px;
   }
   canvas {
     position: fixed;
@@ -24,47 +23,49 @@
     width: 100%;
     height: 100%;
     pointer-events: none;
+    z-index: 2;
   }
   .kartu {
     position: relative;
+    z-index: 1;
     text-align: center;
     max-width: 520px;
     width: 100%;
     background: rgba(61, 10, 20, 0.55);
     border: 1px solid rgba(255, 143, 171, 0.5);
     border-radius: 20px;
-    padding: 40px 26px;
+    padding: 28px 22px;
   }
   .kecil {
     letter-spacing: 3px;
     font-size: 12px;
     text-transform: uppercase;
     color: #ff8fab;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }
   h1 {
     font-family: 'Great Vibes', cursive;
     font-weight: 400;
-    font-size: clamp(46px, 13vw, 68px);
+    font-size: clamp(42px, 12vw, 62px);
     line-height: 1.2;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
   .nama {
-    font-size: clamp(19px, 5.5vw, 26px);
+    font-size: clamp(18px, 5.5vw, 25px);
     font-weight: 600;
     color: #ffc2d1;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
     word-break: break-word;
   }
   p {
     font-size: 15px;
     font-weight: 300;
-    line-height: 1.75;
+    line-height: 1.7;
     color: #ffe5ec;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
   .tanda {
-    margin-top: 24px;
+    margin-top: 18px;
     font-size: 14px;
     color: #ffb3c1;
   }
@@ -78,9 +79,8 @@
   <div class="kecil">Penghujung Tahun</div>
   <h1>Selamat Tahun Baru 2027</h1>
   <div class="nama" id="penerima"></div>
-  <p>Terima kasih untuk semua orang baik yang pernah hadir, dan maaf untuk segala khilaf.
-Menyambut tahun baru dengan harapan baru.</p>
-<p>Semoga kita dipertemukan lagi dengan hal-hal baik, dan orang-orang baik.</p>
+  <p>Terima kasih untuk semua orang baik yang pernah hadir, dan maaf untuk segala khilaf. Menyambut tahun baru dengan harapan baru.</p>
+  <p>Semoga kita dipertemukan lagi dengan hal-hal baik, dan orang-orang baik.</p>
   <p>Terima kasih sudah mempercayakan helmnya ke kami.</p>
   <div class="tanda">Salam hangat,<br><strong>Cuci Helm Tiara</strong></div>
 </main>
@@ -108,16 +108,16 @@ Menyambut tahun baru dengan harapan baru.</p>
 
   function ledakkan() {
     var x = Math.random() * canvas.width;
-    var y = Math.random() * canvas.height * 0.45 + 40;
+    var y = Math.random() * canvas.height * 0.5 + 40;
     var c = warna[Math.floor(Math.random() * warna.length)];
-    for (var i = 0; i < 42; i++) {
-      var sudut = (Math.PI * 2 * i) / 42;
-      var kecepatan = 1.2 + Math.random() * 2.6;
+    for (var i = 0; i < 46; i++) {
+      var sudut = (Math.PI * 2 * i) / 46;
+      var kecepatan = 1.4 + Math.random() * 3;
       partikel.push({
         x: x, y: y,
         vx: Math.cos(sudut) * kecepatan,
         vy: Math.sin(sudut) * kecepatan,
-        hidup: 55 + Math.random() * 25,
+        hidup: 60 + Math.random() * 30,
         warna: c
       });
     }
@@ -131,10 +131,10 @@ Menyambut tahun baru dengan harapan baru.</p>
       p.y += p.vy;
       p.vy += 0.035;
       p.hidup--;
-      ctx.globalAlpha = Math.max(p.hidup / 70, 0);
+      ctx.globalAlpha = Math.max(p.hidup / 80, 0);
       ctx.fillStyle = p.warna;
       ctx.beginPath();
-      ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+      ctx.arc(p.x, p.y, 2.4, 0, Math.PI * 2);
       ctx.fill();
     });
     ctx.globalAlpha = 1;
@@ -143,7 +143,7 @@ Menyambut tahun baru dengan harapan baru.</p>
 
   if (!kurangiGerak) {
     ledakkan();
-    setInterval(ledakkan, 1400);
+    setInterval(ledakkan, 1200);
     gambar();
   }
 </script>
