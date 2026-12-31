@@ -86,17 +86,17 @@
   <div class="kecil">Penghujung Tahun</div>
   <h1>Selamat Tahun Baru 2027</h1>
   <div class="nama" id="penerima"></div>
-  <p>Terima kasih untuk semua orang baik yang pernah hadir, dan maaf untuk segala khilaf. Menyambut tahun baru dengan harapan baru.</p>
+  <p>Terima kasih untuk semua orang baik yang pernah hadir, dan maafkan untuk segala khilaf. Menyambut tahun baru dengan harapan baru.</p>
   <p>Semoga kita dipertemukan lagi dengan hal-hal baik, dan orang-orang baik.</p>
   <p>Terima kasih sudah mempercayakan helmnya ke kami.</p>
-  <div class="tanda">Salam hangat,<br><strong>Cuci Helm Tiara</strong></div>
+  <div class="tanda">Salam hangat,<br><strong>Oma Neng | Cuci Helm Tiara</strong></div>
 </main>
 
 <script>
   var params = new URLSearchParams(window.location.search);
   var nama = params.get('untuk');
   if (!nama || nama.trim() === '') {
-    nama = 'Pelanggan Cuci Helm Tiara';
+    nama = 'Semua';
   }
   document.getElementById('penerima').textContent = 'untuk ' + nama;
 
